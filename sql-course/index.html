@@ -8,10 +8,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fbf7f2,#15100c);--ink:light-dark(#2a1a12,#f3e9df);--mute:light-dark(#7a6656,#b5a291);--panel:light-dark(#ffffff,#211812);--line:light-dark(#eadfd3,#3a2c22);--brand:light-dark(#3b2418,#2a1a11);--accent:#ff6b4a;--ok:light-dark(#137a4b,#4cd38f);--bad:light-dark(#c2361f,#ff8a73);--soft:light-dark(#f4ece3,#2a1f18)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fbf7f2;--ink:#2a1a12;--mute:#7a6656;--panel:#ffffff;--line:#eadfd3;--brand:#3b2418;--accent:#ff6b4a;--ok:#137a4b;--bad:#c2361f;--soft:#f4ece3}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#15100c;--ink:#f3e9df;--mute:#b5a291;--panel:#211812;--line:#3a2c22;--brand:#2a1a11;--accent:#ff6b4a;--ok:#4cd38f;--bad:#ff8a73;--soft:#2a1f18}}
+:root[data-theme=light]{color-scheme:light;--bg:#fbf7f2;--ink:#2a1a12;--mute:#7a6656;--panel:#ffffff;--line:#eadfd3;--brand:#3b2418;--accent:#ff6b4a;--ok:#137a4b;--bad:#c2361f;--soft:#f4ece3}
+:root[data-theme=dark]{color-scheme:dark;--bg:#15100c;--ink:#f3e9df;--mute:#b5a291;--panel:#211812;--line:#3a2c22;--brand:#2a1a11;--accent:#ff6b4a;--ok:#4cd38f;--bad:#ff8a73;--soft:#2a1f18}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",system-ui,sans-serif;overflow-x:hidden;overflow-x:clip}
 code,.mono,textarea{font-family:"JetBrains Mono",ui-monospace,monospace}
 code{background:var(--soft);padding:1px 6px;border-radius:5px;font-size:.88em;overflow-wrap:anywhere;direction:ltr;unicode-bidi:isolate}
 button{font:inherit;cursor:pointer;border:0;border-radius:10px;min-height:44px;padding:0 16px}
